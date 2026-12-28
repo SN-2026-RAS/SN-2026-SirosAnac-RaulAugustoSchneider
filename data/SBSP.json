@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T15:49:04.045082+00:00",
+  "updated_at": "2026-12-28T00:28:37.690392+00:00",
   "data_referencia": "2026-12-27",
   "airport_icao": "SBSP",
   "airport_name": "Sao Paulo / Congonhas",
   "airport_info": {
-    "sg_aerodromo_icao": "SBMQ",
-    "sg_aerodromo_iata": "MCP",
-    "descricao": "ALBERTO ALCOLUMBRE - MACAPÁ - AP - BRASIL"
+    "sg_aerodromo_icao": "SBSP",
+    "sg_aerodromo_iata": "CGH",
+    "descricao": "CONGONHAS - SÃO PAULO - SP - BRASIL"
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
